@@ -1,0 +1,19 @@
+PAQUETE ESPECTRO  ->  sube el CONTENIDO de esta carpeta a un repositorio
+========================================================================
+
+Archivos:
+  index.html                 EXPLORADOR de preprocesado (what-if):
+                             cambia en vivo la derivada, el tamano de ventana
+                             y el grado del polinomio del filtro Savitzky-Golay
+                             y ve el efecto al instante. Vista de las 93
+                             muestras o media +/- desviacion.
+  espectro_interactivo.html  Version simple: botones crudo / pretratado.
+
+Ambos funcionan en el movil (Plotly desde CDN, archivos ligeros).
+
+Subir: entra en la carpeta, selecciona los 2 archivos y arrastralos a GitHub
+(NO subas la carpeta "espectro" entera). La raiz abrira el explorador.
+
+Tras publicar, genera el QR del poster:
+  python scripts/qr_poster.py "https://TU_USUARIO.github.io/REPO_ESP/" ^
+         "Espectro interactivo" "Juega con el preprocesado" esp_qr.png
